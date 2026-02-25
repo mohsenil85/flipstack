@@ -1,0 +1,402 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		167843B45C97AD1FB59AD99E /* Tile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68EDF0C91835C6EDD3EE23A5 /* Tile.swift */; };
+		1B1EE44AF0AAD2FE82E1D80F /* GameScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1B9996C1FEAA1B8BFCF6EC7 /* GameScene.swift */; };
+		22B5F5B9DF13E44144A727F1 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D14DAA9A921152310492A720 /* ContentView.swift */; };
+		246211CDF9872924C62B6E41 /* Entropy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FE009D175A3F3B25427F9EA /* Entropy.swift */; };
+		49E00E4C5B6C298D5793AF1C /* Puzzle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95319B8484EFC47D8CDCCE70 /* Puzzle.swift */; };
+		8C0930461C1250BAF34641FC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 15F71975A1002D77088E9305 /* Assets.xcassets */; };
+		9D91AB6B2C2D2B6CAD44E73F /* GameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83FD93BFDEEB152C89F8D4AC /* GameView.swift */; };
+		BCA475696A893E9BAA0ADB7E /* GameEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5873FBA052EC585B17C1B7F5 /* GameEngine.swift */; };
+		D7E8DF477BB97EFF2FE19546 /* GameStack.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16C146F67205333DDFC511E2 /* GameStack.swift */; };
+		E9679F2916DA916E5C39D1C0 /* SpriteKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 161657B3630214CBEDEF3301 /* SpriteKit.framework */; };
+		FDAE789A88AA388970AF40E1 /* FlipStackApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B052129991496442180C95A4 /* FlipStackApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		15F71975A1002D77088E9305 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		161657B3630214CBEDEF3301 /* SpriteKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SpriteKit.framework; path = System/Library/Frameworks/SpriteKit.framework; sourceTree = SDKROOT; };
+		16C146F67205333DDFC511E2 /* GameStack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameStack.swift; sourceTree = "<group>"; };
+		2FE009D175A3F3B25427F9EA /* Entropy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Entropy.swift; sourceTree = "<group>"; };
+		5037066BDDF9B9D11CEF82D1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		5873FBA052EC585B17C1B7F5 /* GameEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameEngine.swift; sourceTree = "<group>"; };
+		68EDF0C91835C6EDD3EE23A5 /* Tile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tile.swift; sourceTree = "<group>"; };
+		83FD93BFDEEB152C89F8D4AC /* GameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameView.swift; sourceTree = "<group>"; };
+		95319B8484EFC47D8CDCCE70 /* Puzzle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Puzzle.swift; sourceTree = "<group>"; };
+		A346964009B46738572FB90C /* FlipStack.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = FlipStack.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B052129991496442180C95A4 /* FlipStackApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlipStackApp.swift; sourceTree = "<group>"; };
+		B1B9996C1FEAA1B8BFCF6EC7 /* GameScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScene.swift; sourceTree = "<group>"; };
+		D14DAA9A921152310492A720 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B5BA59C8DE3170172892C3F8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E9679F2916DA916E5C39D1C0 /* SpriteKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		10E9B8F2A841346B27DCE156 /* Game */ = {
+			isa = PBXGroup;
+			children = (
+				5873FBA052EC585B17C1B7F5 /* GameEngine.swift */,
+				B1B9996C1FEAA1B8BFCF6EC7 /* GameScene.swift */,
+			);
+			path = Game;
+			sourceTree = "<group>";
+		};
+		187CF3E57ABB42C457034354 = {
+			isa = PBXGroup;
+			children = (
+				A4BF189F35CB7B39ED96B8C0 /* FlipStack */,
+				6F7A2E9176E7188586D24107 /* Frameworks */,
+				6FC1E572C25FC289C73A161B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		226E5FF3602664178EB9C975 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				D14DAA9A921152310492A720 /* ContentView.swift */,
+				83FD93BFDEEB152C89F8D4AC /* GameView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		3D69893C8CA16299CDF83313 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				16C146F67205333DDFC511E2 /* GameStack.swift */,
+				95319B8484EFC47D8CDCCE70 /* Puzzle.swift */,
+				68EDF0C91835C6EDD3EE23A5 /* Tile.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		6F7A2E9176E7188586D24107 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				161657B3630214CBEDEF3301 /* SpriteKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		6FC1E572C25FC289C73A161B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A346964009B46738572FB90C /* FlipStack.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		74CBB33BDA9672ED93DDA47D /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B052129991496442180C95A4 /* FlipStackApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		7E5956C7EC66ACC33448D9A1 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				15F71975A1002D77088E9305 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A4BF189F35CB7B39ED96B8C0 /* FlipStack */ = {
+			isa = PBXGroup;
+			children = (
+				5037066BDDF9B9D11CEF82D1 /* Info.plist */,
+				74CBB33BDA9672ED93DDA47D /* App */,
+				10E9B8F2A841346B27DCE156 /* Game */,
+				3D69893C8CA16299CDF83313 /* Models */,
+				7E5956C7EC66ACC33448D9A1 /* Resources */,
+				B73820D32D8BA9651F26E3CE /* Utilities */,
+				226E5FF3602664178EB9C975 /* Views */,
+			);
+			path = FlipStack;
+			sourceTree = "<group>";
+		};
+		B73820D32D8BA9651F26E3CE /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				2FE009D175A3F3B25427F9EA /* Entropy.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8FB5546AB48D3C8C8A7CB569 /* FlipStack */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 56FEB455ACF1389C4B6E4E16 /* Build configuration list for PBXNativeTarget "FlipStack" */;
+			buildPhases = (
+				CDD8F0215324423B46BA0FDC /* Sources */,
+				061DF156E5CA81CF5D360230 /* Resources */,
+				B5BA59C8DE3170172892C3F8 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FlipStack;
+			packageProductDependencies = (
+			);
+			productName = FlipStack;
+			productReference = A346964009B46738572FB90C /* FlipStack.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5F06E82B8294C028607BE3EB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = A8117953E51D5E25AAB8257F /* Build configuration list for PBXProject "FlipStack" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 187CF3E57ABB42C457034354;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8FB5546AB48D3C8C8A7CB569 /* FlipStack */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		061DF156E5CA81CF5D360230 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8C0930461C1250BAF34641FC /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CDD8F0215324423B46BA0FDC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				22B5F5B9DF13E44144A727F1 /* ContentView.swift in Sources */,
+				246211CDF9872924C62B6E41 /* Entropy.swift in Sources */,
+				FDAE789A88AA388970AF40E1 /* FlipStackApp.swift in Sources */,
+				BCA475696A893E9BAA0ADB7E /* GameEngine.swift in Sources */,
+				1B1EE44AF0AAD2FE82E1D80F /* GameScene.swift in Sources */,
+				D7E8DF477BB97EFF2FE19546 /* GameStack.swift in Sources */,
+				9D91AB6B2C2D2B6CAD44E73F /* GameView.swift in Sources */,
+				49E00E4C5B6C298D5793AF1C /* Puzzle.swift in Sources */,
+				167843B45C97AD1FB59AD99E /* Tile.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		07CFF8400C09F2D1EABC55AB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		8550A555242FF4E49A87C9FE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FlipStack/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.flipstack.app;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B42EA002A1B11A96B2138754 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FlipStack/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.flipstack.app;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BCE99F7F2A691383D024AD80 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		56FEB455ACF1389C4B6E4E16 /* Build configuration list for PBXNativeTarget "FlipStack" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B42EA002A1B11A96B2138754 /* Debug */,
+				8550A555242FF4E49A87C9FE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A8117953E51D5E25AAB8257F /* Build configuration list for PBXProject "FlipStack" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BCE99F7F2A691383D024AD80 /* Debug */,
+				07CFF8400C09F2D1EABC55AB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5F06E82B8294C028607BE3EB /* Project object */;
+}
