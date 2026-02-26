@@ -2,26 +2,24 @@ import SwiftUI
 import SpriteKit
 
 struct GameView: View {
-    @StateObject private var engine = GameEngine(
-        puzzle: Puzzle(colorCount: 3, tilesPerColor: 2, optimalMoves: 3)
-    )
+    @StateObject private var coordinator = GameCoordinator()
 
     var body: some View {
         VStack {
             HStack {
-                Label("\(engine.moveCount)", systemImage: "arrow.triangle.swap")
+                Label("\(coordinator.engine.moveCount)", systemImage: "arrow.triangle.swap")
                     .font(.title2.monospacedDigit())
 
                 Spacer()
 
-                if engine.isSolved {
-                    Label("\(engine.stars) stars", systemImage: "star.fill")
+                if coordinator.engine.isSolved {
+                    Label("\(coordinator.engine.stars) stars", systemImage: "star.fill")
                         .foregroundStyle(.yellow)
                 }
 
-                if engine.canUndo {
+                if coordinator.engine.canUndo {
                     Button {
-                        engine.undo()
+                        coordinator.undo()
                     } label: {
                         Image(systemName: "arrow.uturn.backward")
                     }
@@ -29,20 +27,12 @@ struct GameView: View {
             }
             .padding(.horizontal)
 
-            SpriteView(scene: makeScene())
+            SpriteView(scene: coordinator.scene)
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
                 .ignoresSafeArea(edges: .bottom)
         }
         .navigationTitle("Puzzle")
         .navigationBarTitleDisplayMode(.inline)
-    }
-
-    private func makeScene() -> GameScene {
-        let scene = GameScene(size: CGSize(width: 400, height: 600))
-        scene.scaleMode = .aspectFill
-        scene.anchorPoint = CGPoint(x: 0.5, y: 0.5)
-        scene.tiles = engine.stack.tiles
-        return scene
     }
 }
 

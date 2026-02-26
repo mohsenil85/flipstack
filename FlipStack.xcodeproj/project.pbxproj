@@ -16,6 +16,10 @@
 		9D91AB6B2C2D2B6CAD44E73F /* GameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83FD93BFDEEB152C89F8D4AC /* GameView.swift */; };
 		BCA475696A893E9BAA0ADB7E /* GameEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5873FBA052EC585B17C1B7F5 /* GameEngine.swift */; };
 		D7E8DF477BB97EFF2FE19546 /* GameStack.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16C146F67205333DDFC511E2 /* GameStack.swift */; };
+		E5F6A7B8C9D0E1F2A3B4C5D6 /* GameCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6A7B8C9D0E1F2 /* GameCoordinator.swift */; };
+		F6A7B8C9D0E1F2A3B4C5D6E7 /* GameSceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2C3D4E5F6A7B8C9D0E1F2A3 /* GameSceneDelegate.swift */; };
+		A7B8C9D0E1F2A3B4C5D6E7F8 /* InteractionState.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3D4E5F6A7B8C9D0E1F2A3B4 /* InteractionState.swift */; };
+		B8C9D0E1F2A3B4C5D6E7F8A9 /* HapticManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4E5F6A7B8C9D0E1F2A3B4C5 /* HapticManager.swift */; };
 		E9679F2916DA916E5C39D1C0 /* SpriteKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 161657B3630214CBEDEF3301 /* SpriteKit.framework */; };
 		FDAE789A88AA388970AF40E1 /* FlipStackApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B052129991496442180C95A4 /* FlipStackApp.swift */; };
 /* End PBXBuildFile section */
@@ -33,6 +37,10 @@
 		A346964009B46738572FB90C /* FlipStack.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = FlipStack.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		B052129991496442180C95A4 /* FlipStackApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlipStackApp.swift; sourceTree = "<group>"; };
 		B1B9996C1FEAA1B8BFCF6EC7 /* GameScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScene.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F6A7B8C9D0E1F2 /* GameCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameCoordinator.swift; sourceTree = "<group>"; };
+		B2C3D4E5F6A7B8C9D0E1F2A3 /* GameSceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameSceneDelegate.swift; sourceTree = "<group>"; };
+		C3D4E5F6A7B8C9D0E1F2A3B4 /* InteractionState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InteractionState.swift; sourceTree = "<group>"; };
+		D4E5F6A7B8C9D0E1F2A3B4C5 /* HapticManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticManager.swift; sourceTree = "<group>"; };
 		D14DAA9A921152310492A720 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -51,8 +59,12 @@
 		10E9B8F2A841346B27DCE156 /* Game */ = {
 			isa = PBXGroup;
 			children = (
+				A1B2C3D4E5F6A7B8C9D0E1F2 /* GameCoordinator.swift */,
 				5873FBA052EC585B17C1B7F5 /* GameEngine.swift */,
 				B1B9996C1FEAA1B8BFCF6EC7 /* GameScene.swift */,
+				B2C3D4E5F6A7B8C9D0E1F2A3 /* GameSceneDelegate.swift */,
+				D4E5F6A7B8C9D0E1F2A3B4C5 /* HapticManager.swift */,
+				C3D4E5F6A7B8C9D0E1F2A3B4 /* InteractionState.swift */,
 			);
 			path = Game;
 			sourceTree = "<group>";
@@ -208,10 +220,14 @@
 				22B5F5B9DF13E44144A727F1 /* ContentView.swift in Sources */,
 				246211CDF9872924C62B6E41 /* Entropy.swift in Sources */,
 				FDAE789A88AA388970AF40E1 /* FlipStackApp.swift in Sources */,
+				E5F6A7B8C9D0E1F2A3B4C5D6 /* GameCoordinator.swift in Sources */,
 				BCA475696A893E9BAA0ADB7E /* GameEngine.swift in Sources */,
 				1B1EE44AF0AAD2FE82E1D80F /* GameScene.swift in Sources */,
+				F6A7B8C9D0E1F2A3B4C5D6E7 /* GameSceneDelegate.swift in Sources */,
 				D7E8DF477BB97EFF2FE19546 /* GameStack.swift in Sources */,
 				9D91AB6B2C2D2B6CAD44E73F /* GameView.swift in Sources */,
+				B8C9D0E1F2A3B4C5D6E7F8A9 /* HapticManager.swift in Sources */,
+				A7B8C9D0E1F2A3B4C5D6E7F8 /* InteractionState.swift in Sources */,
 				49E00E4C5B6C298D5793AF1C /* Puzzle.swift in Sources */,
 				167843B45C97AD1FB59AD99E /* Tile.swift in Sources */,
 			);
